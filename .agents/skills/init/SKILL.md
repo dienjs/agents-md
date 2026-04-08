@@ -129,7 +129,7 @@ Create or update `AGENTS.md` at the project root. This is the agent's entry poin
 
 - Modify CI/CD pipelines, deployment configs, or infrastructure without explicit instruction
 - Add dependencies without discussing trade-offs first
-- Push to `main` or `master` directly
+- Push code to git
 - Delete files or directories without confirmation
 - Commit secrets, credentials, or environment-specific values
 ```
